@@ -312,6 +312,19 @@ h1,h2,h3,h4{font-family:var(--display); font-weight:400; margin:0; line-height:1
   .ms-solo-movil{display:flex}
   .ms-solo-escritorio{display:none}
 }
+/* En el teléfono el nombre va en una sola línea, como en la caja y las
+   bolsas. Partido en dos parecía un logotipo y no un nombre. Para que
+   quepa entre los iconos se cierra un poco el espaciado y el tamaño se
+   ajusta al ancho: 14 px en un iPhone normal (390), 17 px en un Pro Max
+   (430). "Collection d'Inspirations" se partía también en dos líneas y
+   en el teléfono se quita; sigue en la portada y en el empaque.      */
+@media (max-width:560px){
+  .ms-marca strong{
+    white-space:nowrap; letter-spacing:.12em;
+    font-size:clamp(11px, calc(8.1vw - 18.2px), 20px);
+  }
+  .ms-marca em{display:none}
+}
 
 /* menú lateral móvil */
 .ms-menu{
