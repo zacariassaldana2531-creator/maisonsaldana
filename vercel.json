@@ -6,7 +6,7 @@
       "has": [
         {
           "type": "host",
-          "value": ".*\\.vercel\\.app"
+          "value": "maisonsaldana(-5ldh)?\\.vercel\\.app"
         }
       ],
       "destination": "https://maisonsaldana.com/$1",
